@@ -1,0 +1,6 @@
+{
+  "name": "SignSpeak AI",
+  "description": "AI-Based Sign Language Recognition System featuring real-time MediaPipe hand tracking, geometric and KNN gesture classification, Web Speech synthesis, sentence builder, dictionary, recognition history, admin dashboard, and a complete Java Spring Boot + MySQL backend project.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
